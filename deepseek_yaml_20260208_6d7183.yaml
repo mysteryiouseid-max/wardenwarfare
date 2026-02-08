@@ -1,0 +1,14 @@
+GraphicsSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Deferred: 0
+PlayerSettings:
+  productName: Prison Empire Lockdown
+  companyName: YourStudio
+  bundleIdentifier: com.yourstudio.prisonempire
+  scriptingBackend: 1
+  apiCompatibilityLevel: 2
+EditorSettings:
+  m_ObjectHideFlags: 0
+  m_SerializedVersion: 2
+  m_EnableEditorAuth: 0
